@@ -88,6 +88,11 @@ _global_script_classes=[ {
 "class": "SpawnPoint",
 "language": "GDScript",
 "path": "res://Systems/Classes/SpawnPoint/SpawnPoint.gd"
+}, {
+"base": "Area2D",
+"class": "StaminaBerry",
+"language": "GDScript",
+"path": "res://Systems/Classes/Level/_building_blocks/StaminaBerry/StaminaBerry.gd"
 } ]
 _global_script_class_icons={
 "Artifact": "",
@@ -105,7 +110,8 @@ _global_script_class_icons={
 "ProgressDB": "",
 "Region": "",
 "SaveSlot": "",
-"SpawnPoint": ""
+"SpawnPoint": "",
+"StaminaBerry": ""
 }
 
 [application]
